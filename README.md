@@ -12,6 +12,8 @@ Hi there! 👋 I'm Mohan
 
 📂 Projects: Career Guidance AI Chatbot and Resume Builder.
 
+💼 LinkedIn: www.linkedin.com/in/maddumohan
+
 🚀 I enjoy learning new technologies, solving problems, and building projects. My goal is to grow as a developer and build a successful career in the IT industry.
 
 ⭐ Thanks for visiting my profile!
