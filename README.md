@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi there! 👋 I'm Mohan
 
-<!--
-**madhumohen11-spec/madhumohen11-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Graduate in Computer Science Engineering (AI & ML).
 
-Here are some ideas to get you started:
+💻 I am passionate about Python programming and web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Python, Django, SQL, and new technologies to improve my technical skills.
+
+🛠️ Technical Skills: Python, Java, SQL, HTML, and CSS.
+
+🤖 Interests: Artificial Intelligence, Machine Learning, and Full Stack Development.
+
+📂 Projects: Career Guidance AI Chatbot and Resume Builder.
+
+🚀 I enjoy learning new technologies, solving problems, and building projects. My goal is to grow as a developer and build a successful career in the IT industry.
+
+⭐ Thanks for visiting my profile!
